@@ -88,7 +88,7 @@ awk '{if($4!="+") $6=16; else $6=0; if($7!="+") $7=16; else $7=0} \
 ## creates a .hic file 
 bash 3d-dna/visualize/run-assembly-visualizer.sh -p false groups.assembly out.links.txt 
 ```
-- Similar with method I, ```groups.hic``` will be create.
+- Similar with method I, ```groups.hic``` will be created.
 --------
 
 
