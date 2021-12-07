@@ -82,7 +82,7 @@ chromap --preset hic -x index -r draft.asm.fasta -1 HiC_read1.fq.gz -2 HiC_read2
 ```bash
 ## Convert .pair file to merged_nodups.txt formats
 grep -v '#' aln.pairs | \
-  awk '{if($4!="+") $6=16; else $6=0; if($7!="+") $7=16; else $7=0} \
+  awk '{if($6!="+") $6=16; else $6=0; if($7!="+") $7=16; else $7=0} \
   $2<=$4{print $6, $2, $3, 0, $7, $4, $5, 1, "1 - - 1  - - -" } \
   $4<$2{print $7, $4, $5, 0, $6, $2, $3, 1, "1 - - 1  - - -" }' > out.links.txt
 
